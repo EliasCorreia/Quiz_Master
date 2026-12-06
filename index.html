@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header class="cabeca" >
+        <p><i class="fa-sharp fa-solid fa-brain"></i><strong>QUIZ</strong> Master</p>
+        <p><i class="fa-solid fa-house"></i><a href="#inivio">Ínicio</a></p>
+        <div class="menu-categoria">
+            <p><i class="fa-solid fa-layer-group"></i>Categoria</p>
+        <select id="categorias" onchange="escolherCategoria()">
+            <option value="">Escolher</option>
+            <option value="mundo">Mundo</option>
+            <option value="futebol">Futebol</option>
+            <option value="filmes">Animais</option>
+            <option value="tecnologia">Tecnologia</option>
+        </select>
+        </div>
+        <p><i class="fa-solid fa-circle-info"></i><a href="#roda">Sobre</a></p>
+    </header>
+
+    <h1 id="inivio">Perguntas e Respostas</h1>
+    <div id="cate">
+        <i class="fa-solid fa-globe" id="fa"></i>
+        <i class="fa-solid fa-futbol" id="fe"></i>
+        <i class="fa-solid fa-cat" id="fi"></i>                                             
+        <i class="fa-solid fa-computer" id="fo"></i>
+    </div>
+    
+    <div id="pR">
+        <nav>
+            <p id="questao"></p>
+            <input id="campo" type="text" placeholder="Responda aqui!">
+            <button onclick="proximo()">Próxima pergunta</button>
+            <p id="feedback">...</p>
+        </nav>
+    </div>
+
+    <div id="ponto">
+        <i class="fa-solid fa-trophy"></i>
+        <p>Pontuação:</p>
+        <p>0</p>
+        <i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i><i class="fa-solid fa-chart-simple"></i>
+    </div>
+
+    <footer id="roda">
+        <section class="conteudo">
+            <h1>Bem-vindo ao Quiz Master!</h1>
+
+            <p>
+                Testa os teus conhecimentos, desafia a tua inteligência
+                e descobre até onde vai a tua sabedoria!
+            </p>
+
+            <h2>Escolhe a tua categoria favorita:</h2>
+
+            <div class="categorias">
+
+
+                <div class="categoria">
+                    <h3>⚽ Futebol</h3>
+                    <p>Testa os teus conhecimentos sobre jogadores, clubes e competições.</p>
+                </div>
+
+                <div class="categoria">
+                    <h3>🌍 Conhecimentos Gerais</h3>
+                    <p>Descobre o quanto sabes sobre o mundo, ciência e história.</p>
+                </div>
+
+                <div class="categoria">
+                    <h3>💻 Tecnologia</h3>
+                    <p>Desafia-te com perguntas sobre informática e programação.</p>
+                </div>
+
+                <div class="categoria">
+                    <h3>🦁 Reino Animal</h3>
+                    <p>Responde a perguntas sobre espécies, habitats e curiosidades da natureza.</p>
+                </div>
+
+            </div>
+
+        </section>
+    </footer>
+
+    <script src="Java.js"></script>
+</body>
+</html>
